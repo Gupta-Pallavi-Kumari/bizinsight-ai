@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BizInsight AI</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <div class="logo">BizInsight AI</div>
+            <div class="status-indicator">
+                <span class="dot green"></span>
+                <span class="status-text">System Online</span>
+            </div>
+        </header>
+
+        <main class="chat-container" id="chat-container">
+            <div class="welcome-screen" id="welcome-screen">
+                <div class="welcome-header">
+                    <h1>Welcome to BizInsight AI</h1>
+                    <p>Your intelligent partner for business growth. How can I assist you today?</p>
+                </div>
+                <div class="business-options">
+                    <button class="option-card" type="button" data-prompt="Analyze the current market trends for SaaS businesses in 2024.">
+                        <span class="icon">📈</span>
+                        <span class="title">Market Analysis</span>
+                        <span class="desc">Analyze current market trends</span>
+                    </button>
+                    <button class="option-card" type="button" data-prompt="Draft a professional email to a client regarding a project delay, keeping a positive and reassuring tone.">
+                        <span class="icon">✉️</span>
+                        <span class="title">Draft Email</span>
+                        <span class="desc">Write a professional client email</span>
+                    </button>
+                    <button class="option-card" type="button" data-prompt="Generate a 5-point marketing strategy to launch a new eco-friendly product.">
+                        <span class="icon">🚀</span>
+                        <span class="title">Marketing Strategy</span>
+                        <span class="desc">Plan a product launch</span>
+                    </button>
+                    <button class="option-card" type="button" data-prompt="Review this financial concept and explain it simply: EBITDA.">
+                        <span class="icon">💰</span>
+                        <span class="title">Financial Review</span>
+                        <span class="desc">Simplify complex finance concepts</span>
+                    </button>
+                </div>
+            </div>
+        </main>
+
+        <div class="input-container">
+            <form id="chat-form">
+                <textarea id="user-input" placeholder="Type your message here..." rows="1" required></textarea>
+                <button type="submit" id="send-btn" aria-label="Send Message">
+                    <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" height="20" width="20" xmlns="http://www.w3.org/2000/svg">
+                        <line x1="22" y1="2" x2="11" y2="13"></line>
+                        <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                    </svg>
+                </button>
+            </form>
+        </div>
+    </div>
+    <script type="module" src="app.js"></script>
+</body>
+</html>
